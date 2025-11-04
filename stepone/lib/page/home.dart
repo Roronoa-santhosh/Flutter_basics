@@ -10,7 +10,7 @@ class Home extends StatelessWidget {
         backgroundColor: const Color.fromARGB(255, 16, 4, 78),
         centerTitle: true,
         title: Text(
-          "Multitask",
+          "hello world",
           
           style: TextStyle(
             
